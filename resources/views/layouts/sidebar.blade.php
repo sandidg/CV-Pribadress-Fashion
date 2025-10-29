@@ -7,10 +7,10 @@
         <h1 class="navbar-brand navbar-brand-autodark d-flex align-items-center">
     <a href="{{ url('/') }}" class="d-flex align-items-center text-decoration-none">
         <!-- Perbesar logo -->
-        <img src="{{ asset('logo/logo1.png') }}" alt="CV SYAFA" style="height: 50px; width: auto;">
+        <img src="{{ asset('logo/logoo.png') }}" alt="CV PRIBADRESS" style="height: 50px; width: auto;">
         
         <!-- Perbesar teks -->
-        <span class="ms-1 text-white fw-semibold fs-2">CV SYAFA</span>
+        <span class="ms-1 text-white fw-semibold fs-2">CV PRIBADRESS</span>
     </a>
 </h1>
 
